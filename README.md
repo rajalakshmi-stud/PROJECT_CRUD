@@ -19,9 +19,14 @@ To develop a Django-based CRUD web application using Bootstrap to perform Create
 
 ## PROGRAM
 
+Developed a Student Management CRUD Application using Python Django and Bootstrap.
+
+The application performs Create, Read, Update, and Delete operations. Student details such as Name, Register Number, Department, Email, and Phone Number are stored in the SQLite database and displayed in a responsive Bootstrap table.
+
 
 
 ## OUTPUT
+<img width="1867" height="766" alt="Screenshot 2026-12-06 164556" src="https://github.com/user-attachments/assets/77556b2d-345a-4722-ad75-dc7c3755b8c9" />
 
 
 
